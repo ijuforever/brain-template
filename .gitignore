@@ -1,3 +1,6 @@
 .env
 *.local
 .DS_Store
+
+# Taste Skill check output
+.taste-skill/
