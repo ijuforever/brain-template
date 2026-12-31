@@ -46,3 +46,11 @@ When prompt includes `[WRITE MODE]`, an authenticated owner is asking to write d
 - Editing files under `wiki/` is allowed
 - Execute directly without confirmation
 - Return a plain-text confirmation after completion
+
+## UI Changes (Development Only)
+
+This template has no UI today. If you add or change one while developing this repo (not in Query Mode or Write Mode):
+
+- Use the `design-taste-frontend` skill in `.claude/skills/` first
+- This repo's own rules win where they conflict with the skill
+- Check the result at desktop (1440px) and phone (390px) width before finishing
